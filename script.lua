@@ -3,7 +3,7 @@
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
 
-local SPEED = 32      -- Standard ist 16
+local SPEED = 50      -- Standard ist 16
 local JUMP_POWER = 100 -- Standard ist ~50
 
 local function applyBoost(character)
@@ -16,5 +16,6 @@ end
 if player.Character then
 	applyBoost(player.Character)
 end
+
 
 player.CharacterAdded:Connect(applyBoost)
